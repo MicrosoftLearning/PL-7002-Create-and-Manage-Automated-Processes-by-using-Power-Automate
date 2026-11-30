@@ -38,7 +38,7 @@ In this lab you will create cloud flows.
 
 1. If the **Welcome to Power Automate** pop-up dialog is displayed, select **Get started**.
 
-1. Select the **Dev One** environment.
+1. Select the **lab environment** you chose in Lab 0.
 
     ![Environment selector in Power Automate.](../media/select-dev-one-environment-power-automate.png)
 
@@ -128,7 +128,7 @@ In this lab you will create cloud flows.
 
 1. Navigate to the Power Automate portal `https://make.powerautomate.com`
 
-1. Make sure you are in the **Dev One** environment.
+1. Make sure you are in the **lab environment** you selected in Lab 0.
 
 1. Select **Home** from the left-side menu.
 
@@ -193,7 +193,7 @@ In this lab you will create cloud flows.
 
 1. Navigate to the Power Automate portal `https://make.powerautomate.com`
 
-1. Make sure you are in the **Dev One** environment.
+1. Make sure you are in the **lab environment** you selected in Lab 0.
 
 1. Select **+ Create** from the left-side menu.
 
@@ -261,7 +261,7 @@ In this lab you will create cloud flows.
 
 1. Navigate to the Power Automate portal `https://make.powerautomate.com`
 
-1. Make sure you are in the **Dev One** environment.
+1. Make sure you are in the **lab environment** you selected in Lab 0.
 
 1. Select **... More** from the left-side menu.
 
