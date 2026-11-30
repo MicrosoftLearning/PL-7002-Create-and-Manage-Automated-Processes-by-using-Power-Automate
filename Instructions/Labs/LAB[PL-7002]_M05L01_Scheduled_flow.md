@@ -35,7 +35,7 @@ In this lab you will create a scheduled flow.
 
 1. Navigate to the Power Automate portal `https://make.powerautomate.com`
 
-1. Make sure you are in the **Dev One** environment.
+1. Make sure you are in the **lab environment** you selected in Lab 0.
 
 1. Select **+ Create** from the left navigation menu.
 
