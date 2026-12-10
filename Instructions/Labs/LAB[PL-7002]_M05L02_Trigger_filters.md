@@ -81,12 +81,7 @@ In this lab you will filter on an update trigger.
 
 1. Select the **When a row is added, modified, or deleted** trigger name and enter `Opportunity changed`.
 
-> [!NOTE]
-> If you encounter an issue editing the trigger name, use **Copilot** to rename it.  
-> Select **Copilot**, and in the Copilot chat enter the following prompt:
-> `Rename the trigger to Opportunity changed`.
-
-3. Select **Modified** for **Change Type**.
+1. Select **Modified** for **Change Type**.
 
 1. Select **Opportunities** for **Table Name**.
 
@@ -129,7 +124,7 @@ In this lab you will filter on an update trigger.
 
 ### Task 2.5 - Row filter
 
-1. Select the **Opportunity changed** trigger.
+1. Select the **Opportunity changed** trigger, if it is not already selected.
 
 1. Select the **Filter Rows** field and enter `cr977_opportunitystatus eq 3` using the **Logical name** from the previous exercise.
 
