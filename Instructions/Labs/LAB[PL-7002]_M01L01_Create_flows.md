@@ -14,14 +14,13 @@ In this lab you will create cloud flows.
 
 ## What you will learn
 
-- How to create Power Automate cloud flows from a template and with Copilot
+- How to create Power Automate cloud flows from a template
 - How to create a Power Automate cloud flow from blank and add actions
 
 ## High-level lab steps
 
 - Create a cloud flow from a template
-- Create a cloud flow with Copilot
-- Create a cloud flow
+- Create a cloud flow from blank
 - Monitor cloud flow activity
   
 ## Prerequisites
@@ -122,74 +121,9 @@ In this lab you will create cloud flows.
 
 1. Select the **<-** Back button from the top left of the command bar.
 
-## Exercise 2 – Create a cloud flow with Copilot
+## Exercise 2 – Create a cloud flow from blank
 
-### Task 2.1 - Enter a prompt
-
-1. Navigate to the Power Automate portal `https://make.powerautomate.com`
-
-1. Make sure you are in the **lab environment** you selected in Lab 0.
-
-1. Select **Home** from the left-side menu.
-
-1. Under **Create your automation with Copilot** enter `Every day send me an email with the daily summary from MSN Weather`
-
-    ![Screenshot of copilot prompt.](../media/copilot-prompt.png)
-
-1. Select **Generate**.
-
-    ![Screenshot of suggested flow.](../media/copilot-suggestion.png)
-
-1. Select **Keep it and continue**.
-
-    ![Screenshot of Copilot review page.](../media/copilot-review.png)
-
-1. Select **Create flow**.
-
-    ![Screenshot of flow created by Copilot.](../media/copilot-flow.png)
-
-### Task 2.2 - Configure flow actions
-
-1. Select the **Get forecast for today** action.
-
-1. Enter `Seattle` for **Location**.
-
-1. In the **Units** drop-down, select **Imperial**.
-
-    ![Screenshot of flow step parameters.](../media/flow-step-parameters.png)
-
-1. Select the **Send an email** action.
-
-1. In the **Body** field, delete the existing content.
-
-1. Select the **dynamic value** icon or enter `/` to **Insert dynamic content**.
-
-1. In the search field, enter `daily summary`.
-
-1. Select **Day Summary**.
-
-1. Select **Save**.
-
-> [!NOTE]
-> If an error with status code **"Forbidden"** and details **"ConnectionAuthorizationFailed"** appears after saving, complete steps 10–13 to create new connections. If no error appears, skip to step 14.
-
-10. Select the **Get forecast for today** action, select **Change connection reference**, select **Add new**, and then select **Create new**.
-
-1. Select the **Get my profile** action, select **Change connection reference**, select **Add new**, and then select **Sign in**. Sign in using the tenant credentials from the Authorized Lab Host.
-
-1. Select the **Send an email** action, select **Change connection reference**, select **Add new**, and then select **Sign in**. Sign in using the tenant credentials from the Authorized Lab Host.
-
-1. After creating the new connections for each action, select **Save**.
-
-1. To test the flow, select **Test**, select **Manually**, and then select **Test**.
-
-1. Select **Run flow** and then select **Done**.
-
-1. Select the **<-** Back button from the top left of the command bar.
-
-## Exercise 3 – Create a cloud flow from blank
-
-### Task 3.1 - Create the trigger
+### Task 2.1 - Create the trigger
 
 1. Navigate to the Power Automate portal `https://make.powerautomate.com`
 
@@ -209,7 +143,7 @@ In this lab you will create cloud flows.
 
 1. Select **Create**.
 
-### Task 3.2 - Configure the trigger
+### Task 2.2 - Configure the trigger
 
 1. Select the **When a new email arrives (V3)** action.
 
@@ -223,9 +157,9 @@ In this lab you will create cloud flows.
 
 1. Select **Inbox** for **Folder**.
 
-### Task 3.3 - Add an action
+### Task 2.3 - Add an action
 
-1. Select the **+** icon under the trigger and select **Add an action**.
+1. Select the **+** icon under the trigger to add a new action.
 
 1. If prompted, select **Allow** for **See text and images copied to clipboard**.
 
@@ -255,9 +189,36 @@ In this lab you will create cloud flows.
 
 1. Select the **<-** Back button from the top left of the command bar.
 
-## Exercise 4 – Monitor flows
+### Task 2.4 - Test the flow
 
-### Task 4.1 - Cloud flow activity
+1. In a new browser tab, navigate to Outlook on the web at `https://outlook.office.com` and sign in using your tenant credentials.
+
+1. Select **New mail**.
+
+1. Enter your tenant user email address in the **To** field.
+
+1. Enter `Important email test` for **Subject** and `Testing the Important email flow.` in the message body.
+
+1. Set the email's importance to **High** by selecting the **!** icon, and then select **Send**.
+
+1. Return to the Power Automate tab and locate the **Important email** flow run in the run history. Refresh the run history if needed.
+
+   > [!NOTE]
+   > It might take a few minutes for the email trigger to detect the new message and start the flow.
+
+1. Confirm that the run status is **Succeeded**, and then select the run's date and time to view its details.
+
+1. Confirm that **When a new email arrives (V3)** and **Post message in a chat or channel** both succeeded.
+
+1. In a new browser tab, navigate to Microsoft Teams at `https://teams.microsoft.com` and sign in using your tenant credentials.
+
+1. Open **Chat** and confirm that you received a message from the flow bot containing **Important email test**.
+
+1. Return to the Power Automate tab and select the **<-** Back button from the top left of the command bar to return to the flow details page.
+
+## Exercise 3 – Monitor flows
+
+### Task 3.1 - Cloud flow activity
 
 1. Navigate to the Power Automate portal `https://make.powerautomate.com`
 
